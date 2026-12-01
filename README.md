@@ -121,8 +121,8 @@ The four leaders of Ride Bangla, as presented on the [leadership page](https://i
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/tabassum-nisha.jpg" alt="Tabassum Nisha" width="150"/><br/>
-      <strong>Tabassum Nisha</strong><br/>
+      <img src="assets/era-talukder.jpg" alt="Era Talukder" width="150"/><br/>
+      <strong>Era Talukder</strong><br/>
       Director, IT Team
     </td>
     <td align="center" width="25%">
@@ -143,10 +143,14 @@ The four leaders of Ride Bangla, as presented on the [leadership page](https://i
   </tr>
 </table>
 
-- **Tabassum Nisha — Director, IT Team.** Every project of the team — from planning and design through development and delivery — runs under her direct leadership and supervision: web, app, UI/UX, logo & brand design, digital marketing and graphics design, ensuring quality and on-time delivery.
+- **Era Talukder — Director, IT Team.** Every project of the team — from planning and design through development and delivery — runs under the direct leadership and supervision of Era Talukder: web, app, UI/UX, logo & brand design, digital marketing and graphics design, ensuring quality and on-time delivery. [Portfolio](https://era-talukder-portfolio.vercel.app/)
 - **Enamul Seddik — Co-Founder & CEO.** Leads the company's vision, strategy and growth, and oversees every service of the Ride Bangla ecosystem. *"Together We Move, A Better Tomorrow."*
 - **Emon Seddik — Co-Founder & Director.** Plays a key role in the company's operations and growth — company operations and strategic decisions, business expansion and partnerships.
 - **Obayedur Rahman Shaikh — Co-Founder & Marketing Director.** Leads brand, marketing and customer engagement — brand strategy and marketing leadership, customer engagement and growth.
+
+**Team members**
+
+- **Tabassum Nisha — IT Team Member.** Member of the Ride Bangla IT Team, listed under *Team Members* on the leadership page with her [portfolio](https://tabassum-nisha-portfolio.vercel.app/) and certificate.
 
 ---
 
