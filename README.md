@@ -143,7 +143,7 @@ The four leaders of Ride Bangla, as presented on the [leadership page](https://i
   </tr>
 </table>
 
-- **Era Talukder — Director, IT Team.** Every project of the team — from planning and design through development and delivery — runs under the direct leadership and supervision of Era Talukder: web, app, UI/UX, logo & brand design, digital marketing and graphics design, ensuring quality and on-time delivery. [Portfolio](https://era-talukder-portfolio.vercel.app/)
+- **Era Talukder — Director, IT Team** (name on documents: Setu Talukder). Every project of the team — from planning and design through development and delivery — runs under the direct leadership and supervision of Era Talukder: web, app, UI/UX, logo & brand design, digital marketing and graphics design, ensuring quality and on-time delivery. [Portfolio](https://era-talukder-portfolio.vercel.app/)
 - **Enamul Seddik — Co-Founder & CEO.** Leads the company's vision, strategy and growth, and oversees every service of the Ride Bangla ecosystem. *"Together We Move, A Better Tomorrow."*
 - **Emon Seddik — Co-Founder & Director.** Plays a key role in the company's operations and growth — company operations and strategic decisions, business expansion and partnerships.
 - **Obayedur Rahman Shaikh — Co-Founder & Marketing Director.** Leads brand, marketing and customer engagement — brand strategy and marketing leadership, customer engagement and growth.
