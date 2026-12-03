@@ -1361,7 +1361,16 @@
         .then(function (fb) {
           var db = fb.firestore();
           var ref = db.collection(COLLECTION).doc(user.uid);
-          return ref.get().then(function (existing) {
+          /* The live `get` rule reads resource.data.status, which is an
+             evaluation error (=> permission-denied) when the document does
+             not exist yet. A first-time reviewer has no document, so a
+             denied pre-read is treated as "no existing review" and the
+             create below proceeds; if the doc DOES exist the rules reject
+             a create-as-update, so nothing unsafe can slip through. */
+          return ref.get().catch(function (err) {
+            if (err && err.code === "permission-denied") return { exists: false, data: function () { return null; } };
+            throw err;
+          }).then(function (existing) {
             if (existing.exists && existing.data().status === "rejected") {
               throw new Error("already-rejected");
             }
