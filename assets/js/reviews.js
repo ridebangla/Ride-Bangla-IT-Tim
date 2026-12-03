@@ -1063,7 +1063,7 @@
     return sdkPromise;
   }
 
-  var authState = { user: null, ready: false, ownStatus: null, ownRating: 0, ownComment: "", ownSourceSite: null };
+  var authState = { user: null, ready: false, ownDocId: null, ownStatus: null, ownRating: 0, ownComment: "", ownSourceSite: null };
 
   /* Own-review delete (shared by the card and the form zone).
      isOwnReview gates on the signed-in uid matching the review's
@@ -1091,9 +1091,10 @@
     if (!user || !user.uid) return Promise.reject(new Error("not-signed-in"));
     return ensureFirebase()
       .then(function (fb) {
-        return fb.firestore().collection(COLLECTION).doc(user.uid).delete();
+        return fb.firestore().collection(COLLECTION).doc(authState.ownDocId || ownSiteDocId(user)).delete();
       })
       .then(function () {
+        authState.ownDocId = ownSiteDocId(user);
         authState.ownStatus = null;
         authState.ownRating = 0;
         authState.ownComment = "";
@@ -1228,32 +1229,54 @@
     formZone.appendChild(box);
   }
 
+  /* PER-SITE REVIEW DOC (fix 2026-12-03): the shared pool keeps one
+     review per account PER SITE. The live rules (isOwnReviewDoc) accept
+     document id == uid OR uid + "_" + sourceSite, so this site writes
+     "<uid>_it". A review the same account left on another Ride Bangla
+     site lives in doc "<uid>" (or "<uid>_<site>") and must never block
+     a review here. A legacy "<uid>" doc is only adopted when its stored
+     sourceSite is this site ("it"). */
+  function ownSiteDocId(user) {
+    return user.uid + "_" + SITE;
+  }
+
   function loadOwnReview(fb, user) {
-    return fb
-      .firestore()
-      .collection(COLLECTION)
-      .doc(user.uid)
-      .get()
+    var col = fb.firestore().collection(COLLECTION);
+    function read(id) {
+      /* A read of a document that does not exist is denied by the live
+         get rule (resource.data on a missing doc) — treat as "no doc". */
+      return col.doc(id).get().then(
+        function (snap) { return snap; },
+        function () { return { exists: false }; }
+      );
+    }
+    function reset() {
+      authState.ownDocId = ownSiteDocId(user);
+      authState.ownStatus = null;
+      authState.ownRating = 0;
+      authState.ownComment = "";
+      authState.ownSourceSite = null;
+    }
+    function adopt(id, d) {
+      authState.ownDocId = id;
+      authState.ownStatus = typeof d.status === "string" ? d.status : null;
+      authState.ownRating = typeof d.rating === "number" ? d.rating : 0;
+      authState.ownComment = typeof d.comment === "string" ? d.comment : "";
+      authState.ownSourceSite = validSourceSite(d.sourceSite) ? d.sourceSite : null;
+    }
+    return read(ownSiteDocId(user))
       .then(function (snap) {
         if (snap.exists) {
-          var d = snap.data() || {};
-          authState.ownStatus = typeof d.status === "string" ? d.status : null;
-          authState.ownRating = typeof d.rating === "number" ? d.rating : 0;
-          authState.ownComment = typeof d.comment === "string" ? d.comment : "";
-          authState.ownSourceSite = validSourceSite(d.sourceSite) ? d.sourceSite : null;
-        } else {
-          authState.ownStatus = null;
-          authState.ownRating = 0;
-          authState.ownComment = "";
-          authState.ownSourceSite = null;
+          adopt(ownSiteDocId(user), snap.data() || {});
+          return null;
         }
+        return read(user.uid).then(function (legacy) {
+          var d = legacy.exists ? legacy.data() || {} : null;
+          if (d && d.sourceSite === SITE) adopt(user.uid, d);
+          else reset();
+        });
       })
-      .catch(function () {
-        authState.ownStatus = null;
-        authState.ownRating = 0;
-        authState.ownComment = "";
-        authState.ownSourceSite = null;
-      });
+      .catch(reset);
   }
 
   function renderForm() {
@@ -1360,7 +1383,7 @@
       ensureFirebase()
         .then(function (fb) {
           var db = fb.firestore();
-          var ref = db.collection(COLLECTION).doc(user.uid);
+          var ref = db.collection(COLLECTION).doc(authState.ownDocId || ownSiteDocId(user));
           /* The live `get` rule reads resource.data.status, which is an
              evaluation error (=> permission-denied) when the document does
              not exist yet. A first-time reviewer has no document, so a
