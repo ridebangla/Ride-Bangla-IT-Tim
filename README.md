@@ -14,7 +14,6 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://it.ridebangla.bd)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://it.ridebangla.bd)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://it.ridebangla.bd)
-[![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)](data/portfolio.json)
 [![Firebase 10.14.1](https://img.shields.io/badge/Firebase-10.14.1-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](assets/js/reviews.js)
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://it.ridebangla.bd)
 
@@ -156,27 +155,7 @@ The four leaders of Ride Bangla, as presented on the [leadership page](https://i
 
 ## Our Work
 
-The homepage portfolio is rendered from [`data/portfolio.json`](data/portfolio.json) — **7 design works** and **5 work videos** (MP4 + poster), each with bilingual titles.
-
-<div align="center">
-  <img src="assets/portfolio/mastul-poster.jpg" alt="Mastul Perfumes — Poster Design" width="270"/>
-  <img src="assets/portfolio/structon-brand.jpg" alt="Structon — Brand Identity" width="270"/>
-  <img src="assets/portfolio/bakery-web.jpg" alt="Bakery Website Design" width="270"/>
-</div>
-
-| Design work | Type |
-|---|---|
-| Mastul Perfumes — Poster Design | Poster |
-| Mastul Perfumes — Banner | Banner |
-| Mastul Perfumes — Logo & Brand Identity | Logo |
-| Bunora Burgers — Brand Identity | Branding |
-| Structon — Brand Identity | Branding |
-| Cream & Crumb — Brand Identity | Branding |
-| Bakery Website Design | Web Design |
-
-Work videos: *Live Coding & App Preview · App Login UI Development · Pizza Mood — Food App UI · Face ID Login UI · Mastul Perfumes — Promo Video.*
-
-Note: these 5 videos are portfolio work videos (screen recordings of builds and UI work). They are **not** a demo video of the IT website itself, and none of them is substituted for the owed laptop-screen site demo above.
+The homepage **Our Work** section shows two sliders: **Live Projects** (Ride Bangla, IT Team, Tools, Studio, AI Agent) and **Brand & Design Work** (logos, NFC card, app UI). Images live in [`assets/projects/`](assets/projects/); the cards are plain HTML in `index.html`.
 
 ---
 
@@ -208,7 +187,7 @@ The homepage carries a **"What Our Customers Say"** section. It reads from the F
 
 - **Bilingual EN | বাংলা** — English by default; the toggle rewrites the page in place and remembers the choice (`localStorage`).
 - **AI Agent on the site** — Ride Bangla's own help agent (widget script verified on all 13 content pages; the 404 page carries no widget).
-- **Data-driven portfolio** — designs and videos load from `data/portfolio.json`, with in-page fallback data.
+- **Work sliders** — live projects and brand/design work in auto-sliding carousels.
 - **WhatsApp-first contact** — the contact form composes a WhatsApp message to the IT Team, with an email fallback to `info@ridebangla.bd`.
 - **IT-site reviews** — approved reviews for this site only, with an honest empty/unavailable state when no review data can be shown, plus own-review edit and delete.
 - **PWA-ready** — favicon, apple-touch icon and maskable PWA icons; `site.webmanifest` included; an app-shell service worker is registered on the homepage.
@@ -234,8 +213,7 @@ No framework, no `npm install`, no build command — the repo deploys as-is. Eve
 |---|---|---|
 | Markup | HTML5 | 13 static content pages + a 404 page |
 | Styling | CSS3 | Inline per page, responsive (role cards 5 → 3 → 2 across breakpoints) |
-| Behaviour | Vanilla JavaScript | Language system, portfolio render, forms, reviews |
-| Data | JSON | `data/portfolio.json` — 7 designs + 5 videos, bilingual titles |
+| Behaviour | Vanilla JavaScript | Language system, work sliders, forms, reviews |
 | Reviews | Firestore | `website_reviews` collection, IT-site filter (`sourceSite == "it"`), via `assets/js/reviews.js` |
 | Dynamic layers | Firebase (code-ready, inert) | "Latest Updates" feed (`assets/js/it-updates.js`) and admin photo overrides (`assets/js/site-photos.js`) — placeholder config only, inert until the site's own Firebase web config is added |
 | Help system | Ride Bangla AI Agent widget | Embedded on all 13 content pages |

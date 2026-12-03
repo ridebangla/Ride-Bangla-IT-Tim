@@ -117,16 +117,8 @@ h2 small{color:var(--r);font-size:inherit}
 .track::-webkit-scrollbar{display:none}
 .it{flex:0 0 auto;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(16,35,26,.1);transition:transform .35s,box-shadow .35s;position:relative}
 .it:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 24px 44px rgba(8,120,63,.2)}
-.dz .it{width:min(300px,76vw);cursor:zoom-in}
-.dz .im{height:330px;background:#eef5f0;display:grid;place-items:center;overflow:hidden}
-.dz .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
-.dz .it:hover .im img{transform:scale(1.06)}
-.vz .it{width:min(240px,64vw)}
-.vz .im{aspect-ratio:9/16;background:#0b1f15;position:relative}
-.vz video,.vz iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
 .cap{padding:12px 14px;font-weight:700;font-size:14.5px;line-height:1.35}
 .tg{position:absolute;top:10px;left:10px;z-index:2;background:rgba(5,60,31,.88);color:#fff;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px}
-.vz .tg{background:rgba(225,6,19,.9)}
 .nb{position:absolute;top:42%;z-index:5;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--gd);font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.2)}
 .nb:hover{background:var(--g);color:#fff}.nb.pv{left:-8px}.nb.nx{right:-8px}
 .dots{display:flex;justify-content:center;gap:7px;margin-top:-6px}
@@ -242,14 +234,15 @@ main h2::after{content:"";display:block;width:54px;height:3px;margin-top:10px;bo
 
 .h1x{font-size:clamp(30px,5.4vw,52px);line-height:1.18;margin:16px 0 14px;letter-spacing:-.5px}.h1x em{font-style:normal;color:var(--r)}.h1x i{font-style:normal;color:var(--g)}.h1x .sub2{display:block;font-size:.62em;color:var(--ink);font-weight:700;margin-top:6px}
 .ic svg{width:26px;height:26px;display:block}::placeholder{color:#54655a;font-weight:600;opacity:1}
-.pjhead{text-align:center;margin:0 0 22px}.pjhead h3{margin:0;font-size:24px;color:var(--gd)}.pjhead p{margin:6px 0 0;color:var(--mut)}
-.pjg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.pj{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(16,35,26,.07);color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}
-a.pj:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,35,26,.12)}
-.pjimg{aspect-ratio:16/10;background:#f3f8f5;overflow:hidden}.pjimg img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.pd.logo .pjimg img{object-fit:contain;padding:10px}.pd.app .pjimg{aspect-ratio:16/10;background:#eef6f1}.pd.app .pjimg img{object-fit:contain;padding:8px}
-.pjb{padding:16px 18px 20px}.pjb h4{margin:0;font-size:18px;color:var(--gd)}.pjd{display:inline-block;margin:4px 0 6px;font-size:13px;font-weight:700;color:var(--r)}.pjb p{margin:6px 0 0;color:var(--mut);font-size:14.5px}
-.pjg2{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.slsub{margin:-6px 0 8px 16px;color:var(--mut);font-size:14.5px}
+.lv .it,.br .it{width:min(310px,78vw)}
+.lv .im{aspect-ratio:16/10;background:#eef5f0;overflow:hidden}.lv .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s;display:block}
+.lv .it:hover .im img{transform:scale(1.06)}
+.br .im{aspect-ratio:4/3;background:#f3f8f5;overflow:hidden;display:grid;place-items:center}.br .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s;display:block}
+.br .it.logo .im img,.br .it.app .im img{object-fit:contain;padding:12px}.br .it.zoom{cursor:zoom-in}
+.br .it:hover .im img{transform:scale(1.05)}
+.it .cap{display:block;padding:14px 16px 18px;text-decoration:none;color:inherit}.it .cap b{display:block;font-size:17px;color:var(--gd)}.it .cap span{display:block;margin-top:5px;color:var(--mut);font-size:14px;line-height:1.5}.it .cap em{display:inline-block;margin-top:10px;font-style:normal;font-weight:800;font-size:13.5px;color:var(--r)}
+a.it{color:inherit;text-decoration:none}
 .pjcta{text-align:center;margin-top:26px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ride Bangla IT Team","url":"https://it.ridebangla.bd/","logo":"https://it.ridebangla.bd/assets/it-logo-transparent.png","parentOrganization":{"@type":"Organization","name":"Ride Bangla Limited","url":"https://ridebangla.bd/","sameAs":["https://facebook.com/ridebangla","https://www.instagram.com/ride.bangla_","https://www.youtube.com/@ridebangla-0","https://www.tiktok.com/@ridebangla"]},"sameAs":["https://facebook.com/ridebanglait0","https://wa.me/8801825234644"]}</script>
@@ -336,19 +329,14 @@ a.pj:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,35,26,.12)}
 <section id="work"><div class="wrap">
   <div class="head rv"><span class="kick">Our Work</span>
     <h2 data-bn="আমাদের কাজ" data-en="Our Work">Our Work</h2>
-    <p data-bn="আমাদের করা ডিজাইন ও অ্যাপ ডেভেলপমেন্টের কিছু নমুনা — নিজে নিজেই স্লাইড হচ্ছে।" data-en="Samples of our design and app development work — sliding automatically.">Samples of our design and app development work — sliding automatically.</p></div>
-  <div class="pjhead rv"><h3 data-bn="লাইভ প্রজেক্ট" data-en="Live Projects">Live Projects</h3><p data-bn="যে ওয়েবসাইট ও প্ল্যাটফর্মগুলো এখন লাইভ আছে" data-en="Websites and platforms running live right now">Websites and platforms running live right now</p></div>
-  <div class="pjg"><a class="pj rv" href="https://ridebangla.bd" target="_blank" rel="noopener"><div class="pjimg"><img src="assets/projects/ridebangla.webp" alt="Ride Bangla — ridebangla.bd" loading="lazy"></div><div class="pjb"><h4>Ride Bangla</h4><span class="pjd">ridebangla.bd</span><p data-bn="রাইড শেয়ারিং, ফুড ও গ্রোসারি ডেলিভারি, কুরিয়ার ও মার্কেটপ্লেস — লাইভ ট্র্যাকিং ও ২৪/৭ সাপোর্টসহ।" data-en="Ride sharing, food and grocery delivery, courier and marketplace — with live tracking and 24/7 support.">Ride sharing, food and grocery delivery, courier and marketplace — with live tracking and 24/7 support.</p></div></a><a class="pj rv" href="https://it.ridebangla.bd" target="_blank" rel="noopener"><div class="pjimg"><img src="assets/projects/it-team.webp" alt="Ride Bangla IT Team — it.ridebangla.bd" loading="lazy"></div><div class="pjb"><h4>Ride Bangla IT Team</h4><span class="pjd">it.ridebangla.bd</span><p data-bn="আমাদের নিজস্ব আইটি ওয়েবসাইট — ওয়েব ও মোবাইল অ্যাপ, ইউআই/ইউএক্স ও গ্রাফিক ডিজাইন, হোস্টিং, আইটি সাপোর্ট ও ডিজিটাল মার্কেটিং।" data-en="Our own IT website — web and mobile apps, UI/UX and graphic design, hosting, IT support and digital marketing.">Our own IT website — web and mobile apps, UI/UX and graphic design, hosting, IT support and digital marketing.</p></div></a><a class="pj rv" href="https://tools.ridebangla.bd" target="_blank" rel="noopener"><div class="pjimg"><img src="assets/projects/tools.webp" alt="Ride Bangla Tools — tools.ridebangla.bd" loading="lazy"></div><div class="pjb"><h4>Ride Bangla Tools</h4><span class="pjd">tools.ridebangla.bd</span><p data-bn="ফ্রি ব্রাউজার টুলস — পিডিএফ, ইমেজ, QR কোড, ক্যালকুলেটরসহ আরও অনেক কিছু — সাইন-আপ ছাড়াই।" data-en="Free browser tools — PDF, image, QR code, calculators and more — with no signup needed.">Free browser tools — PDF, image, QR code, calculators and more — with no signup needed.</p></div></a><a class="pj rv" href="https://studio.ridebangla.bd" target="_blank" rel="noopener"><div class="pjimg"><img src="assets/projects/studio.webp" alt="Ride Bangla Studio — studio.ridebangla.bd" loading="lazy"></div><div class="pjb"><h4>Ride Bangla Studio</h4><span class="pjd">studio.ridebangla.bd</span><p data-bn="টেক্সট বর্ণনা থেকে প্রোমো ভিডিও ও প্রোডাক্ট ছবি বানানোর এআই স্টুডিও — বাংলা ও ইংরেজিতে।" data-en="An AI studio that turns a text description into promo videos and product pictures, in Bengali and English.">An AI studio that turns a text description into promo videos and product pictures, in Bengali and English.</p></div></a><a class="pj rv" href="https://ai.ridebangla.bd" target="_blank" rel="noopener"><div class="pjimg"><img src="assets/projects/ai-agent.webp" alt="Ride Bangla AI Agent — ai.ridebangla.bd" loading="lazy"></div><div class="pjb"><h4>Ride Bangla AI Agent</h4><span class="pjd">ai.ridebangla.bd</span><p data-bn="ওয়েবসাইট চ্যাট, হোয়াটসঅ্যাপ, ফেসবুক, ইনস্টাগ্রাম ও টেলিগ্রামে এআই কাস্টমার সাপোর্ট ও সোশ্যাল অটোমেশন।" data-en="AI customer support and social automation across website chat, WhatsApp, Facebook, Instagram and Telegram.">AI customer support and social automation across website chat, WhatsApp, Facebook, Instagram and Telegram.</p></div></a></div>
-  <div class="pjhead rv" style="margin-top:46px"><h3 data-bn="ব্র্যান্ড ও ডিজাইন" data-en="Brand &amp; Design Work">Brand &amp; Design Work</h3><p data-bn="লোগো, এনএফসি কার্ড ও অ্যাপ ইউআই" data-en="Logos, NFC card and app UI">Logos, NFC card and app UI</p></div>
-  <div class="pjg pjg2"><div class="pj pd logo rv"><div class="pjimg"><img src="assets/projects/logo-ridebangla.webp" alt="Ride Bangla Brand Identity" loading="lazy"></div><div class="pjb"><h4 data-bn="রাইড বাংলা ব্র্যান্ড আইডেন্টিটি" data-en="Ride Bangla Brand Identity">Ride Bangla Brand Identity</h4><p data-bn="রাইড বাংলা ব্র্যান্ড লোগো" data-en="Ride Bangla brand logo">Ride Bangla brand logo</p></div></div><div class="pj pd logo rv"><div class="pjimg"><img src="assets/projects/logo-it-team.webp" alt="Ride Bangla IT Team Logo" loading="lazy"></div><div class="pjb"><h4 data-bn="রাইড বাংলা আইটি টিম লোগো" data-en="Ride Bangla IT Team Logo">Ride Bangla IT Team Logo</h4><p data-bn="আইটি টিমের প্রতীক" data-en="IT Team emblem">IT Team emblem</p></div></div><div class="pj pd wide rv"><div class="pjimg"><img src="assets/projects/nfc-card.webp" alt="NFC Smart Business Card" loading="lazy"></div><div class="pjb"><h4 data-bn="এনএফসি স্মার্ট বিজনেস কার্ড" data-en="NFC Smart Business Card">NFC Smart Business Card</h4><p data-bn="ট্যাপ বা স্ক্যান করলেই ওয়েবসাইট, হোয়াটসঅ্যাপ, ফেসবুক, X ও লোকেশন খোলে।" data-en="Tap or scan to open website, WhatsApp, Facebook, X and location.">Tap or scan to open website, WhatsApp, Facebook, X and location.</p></div></div><div class="pj pd app rv"><div class="pjimg"><img src="assets/projects/app-design.webp" alt="Ride Bangla App Design" loading="lazy"></div><div class="pjb"><h4 data-bn="রাইড বাংলা অ্যাপ ডিজাইন" data-en="Ride Bangla App Design">Ride Bangla App Design</h4><p data-bn="কাস্টমার অ্যাপের হোম স্ক্রিন ইউআই ডিজাইন।" data-en="Customer app home screen UI design.">Customer app home screen UI design.</p></div></div></div>
+    <p data-bn="আমাদের করা লাইভ প্রজেক্ট ও ডিজাইনের কাজ — স্লাইড করে দেখুন।" data-en="Samples of our design and app development work — sliding automatically.">Samples of our design and app development work — sliding automatically.</p></div>
+  <div class="sl lv rv" id="sl-live"><h3 class="t" data-bn="লাইভ প্রজেক্ট" data-en="Live Projects">Live Projects</h3><p class="slsub" data-bn="যে ওয়েবসাইট ও প্ল্যাটফর্মগুলো এখন লাইভ আছে" data-en="Websites and platforms running live right now">Websites and platforms running live right now</p>
+    <button class="nb pv" aria-label="Previous">‹</button><button class="nb nx" aria-label="Next">›</button>
+    <div class="track"><a class="it" href="https://ridebangla.bd" target="_blank" rel="noopener"><span class="tg">ridebangla.bd</span><div class="im"><img src="assets/projects/ridebangla.webp" alt="Ride Bangla — ridebangla.bd" loading="lazy"></div><div class="cap"><b>Ride Bangla</b><span data-bn="রাইড শেয়ারিং, ফুড ও গ্রোসারি ডেলিভারি, কুরিয়ার ও মার্কেটপ্লেস — লাইভ ট্র্যাকিং ও ২৪/৭ সাপোর্টসহ।" data-en="Ride sharing, food and grocery delivery, courier and marketplace — with live tracking and 24/7 support.">Ride sharing, food and grocery delivery, courier and marketplace — with live tracking and 24/7 support.</span><em data-bn="সাইট দেখুন ↗" data-en="Visit site ↗">Visit site ↗</em></div></a><a class="it" href="https://it.ridebangla.bd" target="_blank" rel="noopener"><span class="tg">it.ridebangla.bd</span><div class="im"><img src="assets/projects/it-team.webp" alt="Ride Bangla IT Team — it.ridebangla.bd" loading="lazy"></div><div class="cap"><b>Ride Bangla IT Team</b><span data-bn="আমাদের নিজস্ব আইটি ওয়েবসাইট — ওয়েব ও মোবাইল অ্যাপ, ইউআই/ইউএক্স ও গ্রাফিক ডিজাইন, হোস্টিং, আইটি সাপোর্ট ও ডিজিটাল মার্কেটিং।" data-en="Our own IT website — web and mobile apps, UI/UX and graphic design, hosting, IT support and digital marketing.">Our own IT website — web and mobile apps, UI/UX and graphic design, hosting, IT support and digital marketing.</span><em data-bn="সাইট দেখুন ↗" data-en="Visit site ↗">Visit site ↗</em></div></a><a class="it" href="https://tools.ridebangla.bd" target="_blank" rel="noopener"><span class="tg">tools.ridebangla.bd</span><div class="im"><img src="assets/projects/tools.webp" alt="Ride Bangla Tools — tools.ridebangla.bd" loading="lazy"></div><div class="cap"><b>Ride Bangla Tools</b><span data-bn="ফ্রি ব্রাউজার টুলস — পিডিএফ, ইমেজ, QR কোড, ক্যালকুলেটরসহ আরও অনেক কিছু — সাইন-আপ ছাড়াই।" data-en="Free browser tools — PDF, image, QR code, calculators and more — with no signup needed.">Free browser tools — PDF, image, QR code, calculators and more — with no signup needed.</span><em data-bn="সাইট দেখুন ↗" data-en="Visit site ↗">Visit site ↗</em></div></a><a class="it" href="https://studio.ridebangla.bd" target="_blank" rel="noopener"><span class="tg">studio.ridebangla.bd</span><div class="im"><img src="assets/projects/studio.webp" alt="Ride Bangla Studio — studio.ridebangla.bd" loading="lazy"></div><div class="cap"><b>Ride Bangla Studio</b><span data-bn="টেক্সট বর্ণনা থেকে প্রোমো ভিডিও ও প্রোডাক্ট ছবি বানানোর এআই স্টুডিও — বাংলা ও ইংরেজিতে।" data-en="An AI studio that turns a text description into promo videos and product pictures, in Bengali and English.">An AI studio that turns a text description into promo videos and product pictures, in Bengali and English.</span><em data-bn="সাইট দেখুন ↗" data-en="Visit site ↗">Visit site ↗</em></div></a><a class="it" href="https://ai.ridebangla.bd" target="_blank" rel="noopener"><span class="tg">ai.ridebangla.bd</span><div class="im"><img src="assets/projects/ai-agent.webp" alt="Ride Bangla AI Agent — ai.ridebangla.bd" loading="lazy"></div><div class="cap"><b>Ride Bangla AI Agent</b><span data-bn="ওয়েবসাইট চ্যাট, হোয়াটসঅ্যাপ, ফেসবুক, ইনস্টাগ্রাম ও টেলিগ্রামে এআই কাস্টমার সাপোর্ট ও সোশ্যাল অটোমেশন।" data-en="AI customer support and social automation across website chat, WhatsApp, Facebook, Instagram and Telegram.">AI customer support and social automation across website chat, WhatsApp, Facebook, Instagram and Telegram.</span><em data-bn="সাইট দেখুন ↗" data-en="Visit site ↗">Visit site ↗</em></div></a></div><div class="dots"></div></div>
+  <div class="sl br rv" style="margin-top:34px" id="sl-brand"><h3 class="t" data-bn="ব্র্যান্ড ও ডিজাইন" data-en="Brand &amp; Design Work">Brand &amp; Design Work</h3><p class="slsub" data-bn="লোগো, এনএফসি কার্ড ও অ্যাপ ইউআই" data-en="Logos, NFC card and app UI">Logos, NFC card and app UI</p>
+    <button class="nb pv" aria-label="Previous">‹</button><button class="nb nx" aria-label="Next">›</button>
+    <div class="track"><div class="it zoom logo" data-src="assets/projects/logo-ridebangla.webp"><div class="im"><img src="assets/projects/logo-ridebangla.webp" alt="Ride Bangla Brand Identity" loading="lazy"></div><div class="cap"><b data-bn="রাইড বাংলা ব্র্যান্ড আইডেন্টিটি" data-en="Ride Bangla Brand Identity">Ride Bangla Brand Identity</b><span data-bn="রাইড বাংলা ব্র্যান্ড লোগো" data-en="Ride Bangla brand logo">Ride Bangla brand logo</span></div></div><div class="it zoom logo" data-src="assets/projects/logo-it-team.webp"><div class="im"><img src="assets/projects/logo-it-team.webp" alt="Ride Bangla IT Team Logo" loading="lazy"></div><div class="cap"><b data-bn="রাইড বাংলা আইটি টিম লোগো" data-en="Ride Bangla IT Team Logo">Ride Bangla IT Team Logo</b><span data-bn="আইটি টিমের প্রতীক" data-en="IT Team emblem">IT Team emblem</span></div></div><div class="it zoom wide" data-src="assets/projects/nfc-card.webp"><div class="im"><img src="assets/projects/nfc-card.webp" alt="NFC Smart Business Card" loading="lazy"></div><div class="cap"><b data-bn="এনএফসি স্মার্ট বিজনেস কার্ড" data-en="NFC Smart Business Card">NFC Smart Business Card</b><span data-bn="ট্যাপ বা স্ক্যান করলেই ওয়েবসাইট, হোয়াটসঅ্যাপ, ফেসবুক, X ও লোকেশন খোলে।" data-en="Tap or scan to open website, WhatsApp, Facebook, X and location.">Tap or scan to open website, WhatsApp, Facebook, X and location.</span></div></div><div class="it zoom app" data-src="assets/projects/app-design.webp"><div class="im"><img src="assets/projects/app-design.webp" alt="Ride Bangla App Design" loading="lazy"></div><div class="cap"><b data-bn="রাইড বাংলা অ্যাপ ডিজাইন" data-en="Ride Bangla App Design">Ride Bangla App Design</b><span data-bn="কাস্টমার অ্যাপের হোম স্ক্রিন ইউআই ডিজাইন।" data-en="Customer app home screen UI design.">Customer app home screen UI design.</span></div></div></div><div class="dots"></div></div>
   <div class="pjcta rv"><a class="btn out" href="https://era-talukder-portfolio.vercel.app/" target="_blank" rel="noopener" data-bn="ইরা তালুকদারের পোর্টফোলিও দেখুন" data-en="View Era Talukder's portfolio">View Era Talukder's portfolio</a></div>
-  <div class="pjhead rv" style="margin-top:46px"><h3 data-bn="আরও কাজ" data-en="More Work">More Work</h3></div>
-  <div class="sl dz rv" id="sl-designs"><h3 class="t" data-bn="ডিজাইন কাজ" data-en="Design Work">Design Work</h3>
-    <button class="nb pv" aria-label="Previous">‹</button><button class="nb nx" aria-label="Next">›</button>
-    <div class="track"></div><div class="dots"></div></div>
-  <div class="sl vz rv" id="sl-videos" style="margin-top:34px"><h3 class="t" data-bn="কাজের ভিডিও" data-en="Work Videos">Work Videos</h3>
-    <button class="nb pv" aria-label="Previous">‹</button><button class="nb nx" aria-label="Next">›</button>
-    <div class="track"></div><div class="dots"></div></div>
 </div></section>
 
 
@@ -491,9 +479,6 @@ a.pj:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,35,26,.12)}
 <div class="lb" id="lb"><button aria-label="Close">✕</button><img alt=""></div>
 
 <script>
-var PORTFOLIO_API="";
-var PORTFOLIO_URL="data/portfolio.json";
-var DEFAULT_PORTFOLIO={"designs": [{"src": "assets/portfolio/mastul-poster.jpg", "title": {"bn": "Mastul Perfumes — পোস্টার ডিজাইন", "en": "Mastul Perfumes — Poster Design"}, "tag": "Poster"}, {"src": "assets/portfolio/mastul-banner.jpg", "title": {"bn": "Mastul Perfumes — ব্যানার", "en": "Mastul Perfumes — Banner"}, "tag": "Banner"}, {"src": "assets/portfolio/mastul-logo.jpg", "title": {"bn": "Mastul Perfumes — লোগো ও ব্র্যান্ড আইডেন্টিটি", "en": "Mastul Perfumes — Logo & Brand Identity"}, "tag": "Logo"}, {"src": "assets/portfolio/bunora-brand.jpg", "title": {"bn": "Bunora Burgers — ব্র্যান্ড আইডেন্টিটি", "en": "Bunora Burgers — Brand Identity"}, "tag": "Branding"}, {"src": "assets/portfolio/structon-brand.jpg", "title": {"bn": "Structon — ব্র্যান্ড আইডেন্টিটি", "en": "Structon — Brand Identity"}, "tag": "Branding"}, {"src": "assets/portfolio/cream-crumb-brand.jpg", "title": {"bn": "Cream & Crumb — ব্র্যান্ড আইডেন্টিটি", "en": "Cream & Crumb — Brand Identity"}, "tag": "Branding"}, {"src": "assets/portfolio/bakery-web.jpg", "title": {"bn": "বেকারি ওয়েবসাইট ডিজাইন", "en": "Bakery Website Design"}, "tag": "Web Design"}], "videos": [{"src": "assets/videos/work-1.mp4", "poster": "assets/videos/work-1.jpg", "title": {"bn": "লাইভ কোডিং ও অ্যাপ প্রিভিউ", "en": "Live Coding & App Preview"}}, {"src": "assets/videos/work-2.mp4", "poster": "assets/videos/work-2.jpg", "title": {"bn": "অ্যাপ লগইন UI ডেভেলপমেন্ট", "en": "App Login UI Development"}}, {"src": "assets/videos/work-3.mp4", "poster": "assets/videos/work-3.jpg", "title": {"bn": "Pizza Mood — ফুড অ্যাপ UI", "en": "Pizza Mood — Food App UI"}}, {"src": "assets/videos/work-4.mp4", "poster": "assets/videos/work-4.jpg", "title": {"bn": "Face ID লগইন UI", "en": "Face ID Login UI"}}, {"src": "assets/videos/work-5.mp4", "poster": "assets/videos/work-5.jpg", "title": {"bn": "Mastul Perfumes — প্রোমো ভিডিও", "en": "Mastul Perfumes — Promo Video"}}]};
 
 
 (function(){
@@ -505,31 +490,14 @@ apply();
 document.getElementById("y").textContent=new Date().getFullYear();
 var lb=document.getElementById("lb");
 lb.onclick=function(){lb.classList.remove("on")};
-function tx(o){return typeof o==="string"?o:(o&&(o[L]||o.bn||o.en))||""}
-function build(id,items,kind){
+function slider(id,ms){
   var box=document.getElementById(id);if(!box)return;
-  var tr=box.querySelector(".track"),dots=box.querySelector(".dots");tr.innerHTML="";dots.innerHTML="";
-  if(!items||!items.length){box.style.display="none";return}
-  box.style.display="";
-  items.forEach(function(d,i){
-    var c=document.createElement("div");c.className="it";var im=document.createElement("div");im.className="im";
-    if(kind==="d"){var g=document.createElement("img");g.setAttribute("data-photo-slot","portfolio-design-"+(i+1));g.src=d.src;g.alt=tx(d.title);g.loading="lazy";im.appendChild(g);
-      c.onclick=function(){lb.querySelector("img").src=d.src;lb.classList.add("on")};
-      if(d.tag){var t=document.createElement("span");t.className="tg";t.textContent=d.tag;c.appendChild(t)}}
-    else if(d.type==="youtube"){im.innerHTML='<iframe src="https://www.youtube.com/embed/'+encodeURIComponent(d.id)+'" allowfullscreen loading="lazy"></iframe>'}
-    else{var v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");v.preload="metadata";if(d.poster)v.poster=d.poster;v.setAttribute("data-photo-slot","portfolio-video-"+(i+1));
-      var sr=document.createElement("source");sr.src=d.src;sr.type="video/mp4";v.appendChild(sr);
-      var er=document.createElement("div");er.style.cssText="position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:14px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:700;z-index:1";er.textContent="Video unavailable";
-      sr.addEventListener("error",function(){er.style.display="flex"});
-      v.addEventListener("click",function(){if(v.dataset.u)return;v.dataset.u="1";v.muted=false;v.loop=false;v.controls=true;v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play().catch(function(){})})});
-      v.addEventListener("play",function(){if(!v.muted)document.querySelectorAll(".vz video").forEach(function(o){if(o!==v&&!o.muted)o.pause()})});
-      im.appendChild(v);im.appendChild(er);
-      var t2=document.createElement("span");t2.className="tg";t2.textContent="▶ Video";c.appendChild(t2)}
-    c.appendChild(im);var cp=document.createElement("div");cp.className="cap";cp.setAttribute("data-t",JSON.stringify(d.title||""));cp.textContent=tx(d.title);c.appendChild(cp);
-    tr.appendChild(c);var dt=document.createElement("i");dots.appendChild(dt);
-  });
-  var cards=[].slice.call(tr.children),dts=[].slice.call(dots.children),paused=false,idx=0,animT=null;
-  function step(){var w=cards[0].offsetWidth+16;return w}
+  var tr=box.querySelector(".track"),dots=box.querySelector(".dots");
+  var cards=[].slice.call(tr.children);if(!cards.length){box.style.display="none";return}
+  cards.forEach(function(c){dots.appendChild(document.createElement("i"));
+    if(c.classList.contains("zoom"))c.onclick=function(){lb.querySelector("img").src=c.getAttribute("data-src");lb.classList.add("on")}});
+  var dts=[].slice.call(dots.children),paused=false,idx=0,animT=null;
+  function step(){return cards[0].offsetWidth+16}
   function go(n){idx=(n+cards.length)%cards.length;tr.scrollTo({left:idx*step(),behavior:"smooth"});clearTimeout(animT);animT=setTimeout(function(){animT=null;sync()},700)}
   function sync(){var i=Math.round(tr.scrollLeft/step());var ci=Math.max(0,Math.min(cards.length-1,i));if(!animT)idx=ci;dts.forEach(function(x,k){x.className=k===ci?"on":""})}
   tr.addEventListener("scroll",sync,{passive:true});sync();
@@ -537,17 +505,9 @@ function build(id,items,kind){
   ["mouseenter","touchstart","focusin"].forEach(function(e){box.addEventListener(e,function(){paused=true},{passive:true})});
   ["mouseleave","touchend","focusout"].forEach(function(e){box.addEventListener(e,function(){setTimeout(function(){paused=false},2500)},{passive:true})});
   var maxLeft=function(){return tr.scrollWidth-tr.clientWidth-4};
-  function busy(){return kind==="v"&&cards.some(function(c){var v=c.querySelector("video");return v&&v.dataset.u&&!v.paused&&!v.ended})}
-  setInterval(function(){if(paused||document.hidden||busy())return;if(tr.scrollLeft>=maxLeft())go(0);else go(idx+1)},kind==="d"?3200:4200);
-  if(kind==="v"&&"IntersectionObserver" in window){var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target.querySelector("video");if(!v)return;if(x.isIntersecting){if(v.dataset.u)return;var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{root:tr,threshold:.6});cards.forEach(function(c){vo.observe(c)})}
-  else if(kind==="v"){cards.forEach(function(c){var v=c.querySelector("video");if(v)v.play().catch(function(){})})}
+  setInterval(function(){if(paused||document.hidden)return;if(tr.scrollLeft>=maxLeft())go(0);else go(idx+1)},ms);
 }
-var PF=DEFAULT_PORTFOLIO;
-function render(){build("sl-designs",PF.designs,"d");build("sl-videos",PF.videos,"v")}
-function relabel(){document.querySelectorAll(".cap[data-t]").forEach(function(c){try{c.textContent=tx(JSON.parse(c.getAttribute("data-t")))}catch(e){}})}
-btn.addEventListener("click",relabel);
-function load(u,ok){fetch(u,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(j&&(j.designs||j.videos))PF=j;render()}).catch(function(){ok?ok():render()})}
-if(PORTFOLIO_API)load(PORTFOLIO_API,function(){load(PORTFOLIO_URL)});else load(PORTFOLIO_URL);
+slider("sl-live",3800);slider("sl-brand",3200);
 var els=document.querySelectorAll(".rv");
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}
 else els.forEach(function(e){e.classList.add("in")});
