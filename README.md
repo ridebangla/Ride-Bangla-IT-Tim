@@ -150,7 +150,7 @@ The four leaders of Ride Bangla, as presented on the [leadership page](https://i
 
 **Team members**
 
-- **Tabassum Nisha — IT Team Member.** Member of the Ride Bangla IT Team, listed under *Team Members* on the leadership page with her [portfolio](https://tabassum-nisha-portfolio.vercel.app/) and certificate.
+- **Tabassum Nisha — IT Team Member.** Member of the Ride Bangla IT Team, listed under *Team Members* on the leadership page with her [portfolio](https://tabassum-nisha-portfolio.vercel.app/).
 
 ---
 
@@ -190,10 +190,6 @@ Alongside the Director, the homepage presents the team's specialist roles: **IT 
 
 The homepage carries a **"What Our Customers Say"** section. It reads from the Firestore collection `website_reviews` via [`assets/js/reviews.js`](assets/js/reviews.js) (`reviews.js?v=7` at this HEAD) — but what a visitor sees here is **this site's reviews only**: cards are filtered to `sourceSite == "it"`, and the ratings block renders only the IT row (stars + count, no other site's row, no overall row). There is no fake or seeded data: an empty pool renders an honest empty state, and a failed fetch renders a distinct "temporarily unavailable" state. No live review count or rating figure is snapshotted in this README — the live pool changes, and a static figure would go stale.
 
-<div align="center">
-  <img src="docs/screenshots/fresh-home-reviews.png" alt="IT Team home — reviews section, fresh capture 2026-11-01: 'IT Team ratings' showing only the IT row ('This website / No reviews yet') and the honest empty state 'No customer reviews are published yet'" width="720"/>
-  <br/><em>Reviews section as captured 2026-11-01 — the live pool's empty state on that date (cropped from home-PDF page 5 to the content region only). The pool changes, so this image shows the state on the capture date, not a permanent figure.</em>
-</div>
 
 **New reviews publish immediately** — a new submission is saved approved and goes live at once; there is no admin-approval waiting step.
 
@@ -222,32 +218,11 @@ The homepage carries a **"What Our Customers Say"** section. It reads from the F
 
 ## Screenshots Gallery
 
-<div align="center">
-  <img src="docs/screenshots/fresh-home-top.png" alt="IT Team home (top) — fresh capture, 2026-11-01: hero with the IT emblem, tagline 'Your Dream Digital Solution', stat chips '6 Team members / 9 IT services', and the start of 'Our IT Services'" width="720"/>
-  <br/><em>IT Team home (top) — fresh capture, 2026-11-01, cropped to a landscape band (hero through the “Our IT Services” heading) from the portrait print render; a band, not a native viewport screenshot.</em>
-</div>
 
-<div align="center">
-  <img src="docs/screenshots/fresh-home-services.png" alt="IT Team home — services section, fresh capture 2026-11-01: services showcase and all 9 service chips (Web Application, Mobile App, UI/UX Design, Graphic Design, Digital Marketing, Hosting & Domain, Email Solution, IT Support, AI Customer Service Agent)" width="720"/>
-  <br/><em>IT Team home — services section, fresh capture 2026-11-01 (cropped from home-PDF page 2 to the content region only; no content altered within the crop).</em>
-</div>
 
-<div align="center">
-  <img src="docs/screenshots/fresh-leadership.png" alt="IT Team leadership page — IT Team Director card band, fresh capture 2026-11-01: Tabassum Nisha, IT Team Director, with bio and project buttons" width="720"/>
-  <br/><em>Leadership page — IT Team Director card band, fresh capture 2026-11-01 (cropped from the portrait print render to the card band only; no content altered within the crop).</em>
-</div>
 
-<div align="center">
-  <img src="docs/screenshots/fresh-about.png" alt="IT Team about page — 'Who We Are' band, fresh capture 2026-11-01: intro paragraph and three points (Innovation · Creativity · Success; Small Steps, Big Dreams; Planning, design, development and support in one place)" width="720"/>
-  <br/><em>About page — “Who We Are” band, fresh capture 2026-11-01 (cropped from the portrait print render to the heading-and-intro band only; no content altered within the crop).</em>
-</div>
 
-<div align="center">
-  <img src="docs/screenshots/fresh-contact.png" alt="IT Team contact page — heading and contact details card band, fresh capture 2026-11-01: WhatsApp +880 1825-234644, Email info@ridebangla.bd, Website, Location Faridpur 7803, Facebook, social buttons" width="720"/>
-  <br/><em>Contact page — heading and contact details card band, fresh capture 2026-11-01 (cropped from the portrait print render to the heading-and-card band only; no content altered within the crop).</em>
-</div>
 
-> The screenshots above are all fresh captures of the live site at it.ridebangla.bd (public pages, captured 2026-11-01, laptop-viewport browser session printed to PDF). The home-top, leadership, about and contact images are landscape bands cropped to their content regions only — no content altered within any crop — and are captioned as bands, not native viewport screenshots. The services image is the homepage services SECTION (index.html#services), not the separate services page. The repo's pre-Phase-C desktop screenshots (`docs/screenshots/live-*-desktop.png`, captioned 2026-10-23) are deliberately **not** reused, because fresh captures are mandatory for this repo and those predate the Phase C footer-logo and role-card changes. No phone screenshot and no phone video is used anywhere in this README: the repo's phone demo GIF (`docs/demo/demo.gif`) is deliberately **not** embedded — it is a portrait phone recording, and the owner standard admits laptop/computer-screen video only.
 
 ---
 
@@ -276,7 +251,7 @@ No framework, no `npm install`, no build command — the repo deploys as-is. Eve
 | Page | What it covers |
 |---|---|
 | [Home](https://it.ridebangla.bd/) | Company + IT Team introduction, services, team, portfolio, reviews, contact |
-| [About](https://it.ridebangla.bd/about.html) | The team, the company, the certificate |
+| [About](https://it.ridebangla.bd/about.html) | The IT Team, the company and what we do |
 | [Leadership](https://it.ridebangla.bd/leadership.html) | The four leaders of Ride Bangla |
 | [Services](https://it.ridebangla.bd/services.html) | All IT services in one place |
 | [Contact](https://it.ridebangla.bd/contact.html) | WhatsApp-first contact form, email fallback |
